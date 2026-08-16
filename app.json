@@ -33,7 +33,8 @@
         {
           "cameraPermission": "Permita o acesso à câmera para escanear os códigos de barras dos livros."
         }
-      ]
+      ],
+      "expo-status-bar"
     ],
     "extra": {
       "eas": {
